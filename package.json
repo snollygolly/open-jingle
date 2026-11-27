@@ -1,0 +1,20 @@
+{
+  "name": "open-jingle",
+  "version": "0.1.0",
+  "description": "Procedural jingles of arbitrary length, synthesized with Web Audio. No samples, no dependencies.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./engine": "./src/engine.js",
+    "./synth": "./src/synth.js",
+    "./player": "./src/player.js"
+  },
+  "files": ["src"],
+  "scripts": {
+    "demo": "node scripts/serve.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
